@@ -1,0 +1,289 @@
+
+/* ==============================
+   IQLEARN - RESPONSIVE STYLES
+============================== */
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1024px) {
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .hero-content {
+    gap: 35px;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero-text h1 {
+    font-size: 52px;
+  }
+
+}
+
+/* TABLETS AND MOBILE NAVIGATION */
+
+@media (max-width: 768px) {
+
+  .container {
+    width: 92%;
+  }
+
+  .navbar {
+    min-height: 72px;
+    position: relative;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .menu-toggle {
+    display: block;
+    order: 3;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    background: var(--white);
+    padding: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+
+  .nav-actions {
+    margin-left: auto;
+    gap: 12px;
+  }
+
+  .login-btn {
+    font-size: 12px;
+  }
+
+  .signup-btn {
+    padding: 10px 13px;
+    font-size: 11px;
+  }
+
+  .hero {
+    padding: 70px 0;
+  }
+
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-text > p {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-text h1 {
+    font-size: 48px;
+  }
+
+  .hero-visual {
+    width: 100%;
+  }
+
+  .learning-card {
+    max-width: 500px;
+  }
+
+  .features-section,
+  .exam-section {
+    padding: 70px 0;
+  }
+
+  .exam-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .copyright {
+    text-align: left;
+  }
+
+}
+
+/* SMALL MOBILE PHONES */
+
+@media (max-width: 480px) {
+
+  .container {
+    width: 91%;
+  }
+
+  .navbar {
+    gap: 8px;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .nav-actions {
+    gap: 9px;
+  }
+
+  .login-btn {
+    font-size: 11px;
+  }
+
+  .signup-btn {
+    padding: 9px 10px;
+    font-size: 10px;
+  }
+
+  .menu-toggle {
+    font-size: 24px;
+  }
+
+  .hero {
+    padding: 60px 0;
+  }
+
+  .hero-label {
+    font-size: 9px;
+    padding: 7px 11px;
+  }
+
+  .hero-text h1 {
+    font-size: 39px;
+    letter-spacing: -1.7px;
+  }
+
+  .hero-text > p {
+    font-size: 14px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .primary-btn,
+  .secondary-btn {
+    text-align: center;
+    padding: 14px 18px;
+    font-size: 13px;
+  }
+
+  .learning-card {
+    padding: 22px;
+  }
+
+  .learning-card h3 {
+    font-size: 20px;
+  }
+
+  .card-footer {
+    font-size: 8px;
+  }
+
+  .section-heading {
+    margin-bottom: 35px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+
+  .section-heading p {
+    font-size: 13px;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .feature-card {
+    padding: 23px;
+  }
+
+  .exam-card {
+    padding: 27px;
+    min-height: auto;
+  }
+
+  .exam-card h3 {
+    font-size: 21px;
+  }
+
+  .cta-section {
+    padding: 65px 0;
+  }
+
+  .cta-content h2 {
+    font-size: 27px;
+  }
+
+  .footer-links {
+    gap: 15px;
+  }
+
+}
+
+/* VERY SMALL PHONES */
+
+@media (max-width: 360px) {
+
+  .navbar {
+    gap: 6px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .nav-actions {
+    gap: 7px;
+  }
+
+  .signup-btn {
+    padding: 8px;
+    font-size: 9px;
+  }
+
+  .login-btn {
+    font-size: 10px;
+  }
+
+  .menu-toggle {
+    font-size: 21px;
+  }
+
+  .hero-text h1 {
+    font-size: 34px;
+  }
+
+}

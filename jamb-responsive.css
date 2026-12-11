@@ -1,0 +1,186 @@
+
+/* =====================================
+   IQLEARN - JAMB RESPONSIVE STYLES
+===================================== */
+
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1024px) {
+
+  .jamb-hero .container {
+    gap: 35px;
+  }
+
+  .jamb-hero h1 {
+    font-size: 44px;
+  }
+
+  .jamb-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jamb-subject-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
+
+
+/* TABLETS */
+
+@media (max-width: 768px) {
+
+  .jamb-hero {
+    padding: 70px 0;
+  }
+
+  .jamb-hero .container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .jamb-hero h1 {
+    font-size: 38px;
+  }
+
+  .jamb-hero p {
+    font-size: 14px;
+  }
+
+  .jamb-hero-visual {
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .jamb-intro-section,
+  .jamb-features-section,
+  .jamb-subjects-section,
+  .jamb-format-section,
+  .jamb-how-section,
+  .jamb-access-section {
+    padding: 65px 0;
+  }
+
+  .jamb-features-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .jamb-subject-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jamb-intro-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .jamb-format-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jamb-how-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jamb-access-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+
+  .jamb-hero {
+    padding: 55px 0;
+  }
+
+  .jamb-hero h1 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .jamb-hero p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .jamb-hero-buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .jamb-hero-buttons a {
+    width: 100%;
+    text-align: center;
+  }
+
+  .jamb-hero-visual {
+    padding: 20px;
+  }
+
+  .jamb-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .jamb-subject-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .jamb-format-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .jamb-how-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .jamb-feature-card,
+  .jamb-format-card,
+  .jamb-how-card {
+    padding: 23px 20px;
+  }
+
+  .jamb-intro-content h2 {
+    font-size: 27px;
+  }
+
+  .jamb-section-heading h2 {
+    font-size: 27px;
+  }
+
+  .jamb-access-card {
+    padding: 28px 22px;
+  }
+
+}
+
+
+/* SMALL MOBILE PHONES */
+
+@media (max-width: 380px) {
+
+  .jamb-hero h1 {
+    font-size: 28px;
+  }
+
+  .jamb-subject-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .jamb-intro-content h2,
+  .jamb-section-heading h2 {
+    font-size: 24px;
+  }
+
+  .jamb-access-card {
+    padding: 24px 18px;
+  }
+
+}
