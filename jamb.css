@@ -1,0 +1,122 @@
+
+/* JAMB PAGE RESPONSIVE STYLES */
+
+@media (max-width: 1024px) {
+
+  .jamb-hero-grid {
+    gap: 35px;
+  }
+
+  .jamb-feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jamb-subject-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .jamb-hero {
+    padding: 70px 0;
+  }
+
+  .jamb-hero-grid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .jamb-hero-text {
+    text-align: center;
+  }
+
+  .jamb-hero-text > p {
+    max-width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .jamb-hero-buttons,
+  .jamb-benefits {
+    justify-content: center;
+  }
+
+  .jamb-dashboard-card {
+    max-width: 500px;
+  }
+
+  .jamb-feature-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jamb-subject-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jamb-steps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jamb-access-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .jamb-hero {
+    padding: 55px 0;
+  }
+
+  .jamb-hero-text h1 {
+    font-size: 37px;
+  }
+
+  .jamb-hero-text > p {
+    font-size: 13px;
+  }
+
+  .jamb-hero-buttons {
+    flex-direction: column;
+  }
+
+  .jamb-hero-buttons a {
+    text-align: center;
+  }
+
+  .jamb-benefits {
+    gap: 10px;
+    flex-direction: column;
+  }
+
+  .jamb-dashboard-card {
+    padding: 22px;
+  }
+
+  .jamb-feature-grid,
+  .jamb-subject-grid,
+  .jamb-steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .jamb-feature-card {
+    padding: 23px;
+  }
+
+  .jamb-intro,
+  .jamb-features-section,
+  .jamb-subject-section,
+  .jamb-how-section,
+  .jamb-access-section {
+    padding: 65px 0;
+  }
+
+  .jamb-access-card {
+    padding: 22px;
+  }
+
+}

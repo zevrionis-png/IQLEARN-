@@ -1,0 +1,216 @@
+
+/* =====================================
+   IQLEARN - PRICING RESPONSIVE STYLES
+===================================== */
+
+
+/* TABLETS AND SMALL LAPTOPS */
+
+@media (max-width: 1024px) {
+
+  .premium-benefit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .why-premium-content {
+    gap: 35px;
+  }
+
+}
+
+
+/* TABLETS */
+
+@media (max-width: 768px) {
+
+  .pricing-hero {
+    padding: 80px 0 65px;
+  }
+
+  .pricing-hero h1 {
+    font-size: 38px;
+  }
+
+  .pricing-hero p {
+    font-size: 14px;
+  }
+
+  .pricing-hero-points {
+    gap: 15px;
+  }
+
+  .free-access-section,
+  .premium-section,
+  .subscription-section,
+  .comparison-section,
+  .why-premium-section,
+  .pricing-faq-section {
+    padding: 65px 0;
+  }
+
+  .free-access-card {
+    padding: 30px 25px;
+  }
+
+  .premium-benefit-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .subscription-grid {
+    gap: 18px;
+  }
+
+  .subscription-card {
+    padding: 32px 22px;
+  }
+
+  .subscription-price {
+    font-size: 36px;
+  }
+
+  .why-premium-content {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .why-premium-content h2 {
+    font-size: 29px;
+  }
+
+  .pricing-cta {
+    padding: 70px 0;
+  }
+
+}
+
+
+/* MOBILE PHONES */
+
+@media (max-width: 600px) {
+
+  .pricing-hero {
+    padding: 65px 0 55px;
+  }
+
+  .pricing-hero h1 {
+    font-size: 32px;
+  }
+
+  .pricing-hero p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .pricing-hero-points {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .free-access-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .free-access-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .premium-benefit-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .premium-benefit-card {
+    padding: 24px 20px;
+  }
+
+  .subscription-grid {
+    grid-template-columns: 1fr;
+    max-width: 430px;
+  }
+
+  .subscription-card {
+    padding: 35px 25px;
+  }
+
+  .subscription-price {
+    font-size: 38px;
+  }
+
+  .comparison-table th,
+  .comparison-table td {
+    padding: 14px 12px;
+    font-size: 12px;
+  }
+
+  .why-premium-content h2 {
+    font-size: 26px;
+  }
+
+  .pricing-faq-list details {
+    padding: 18px;
+  }
+
+  .pricing-faq-list summary {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .pricing-faq-list details p {
+    font-size: 12px;
+  }
+
+  .pricing-cta h2 {
+    font-size: 29px;
+  }
+
+  .pricing-cta-buttons {
+    flex-direction: column;
+  }
+
+  .pricing-cta-buttons a {
+    width: 100%;
+  }
+
+}
+
+
+/* SMALL MOBILE PHONES */
+
+@media (max-width: 380px) {
+
+  .pricing-hero h1 {
+    font-size: 28px;
+  }
+
+  .free-access-card {
+    padding: 23px 18px;
+  }
+
+  .free-access-header h3 {
+    font-size: 22px;
+  }
+
+  .free-price {
+    font-size: 30px;
+  }
+
+  .subscription-card {
+    padding: 32px 19px;
+  }
+
+  .subscription-price {
+    font-size: 34px;
+  }
+
+  .pricing-cta h2 {
+    font-size: 25px;
+  }
+
+  .pricing-faq-list summary {
+    font-size: 13px;
+  }
+
+}
